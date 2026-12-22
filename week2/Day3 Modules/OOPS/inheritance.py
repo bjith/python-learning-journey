@@ -54,3 +54,30 @@ class Cat(Animal):
 dog=Dog()
 cat=Cat()
 dog.walk()
+
+
+##Super()
+# class Parent:
+#     def __init__(self):
+#         print('Parent class')
+#     def greet(self):
+#         print('Hello')
+# class Child(Parent):
+#     def __init__(self):
+#         super().__init__()
+#         super().greet()
+#         print('Child class')
+# c=Child()
+##
+class Parent:
+    def __init__(self):
+        print('Parent class')
+    def greet(self,name):
+        self.name=name
+        print(f'Hello {name}')
+class Child(Parent):
+    def __init__(self,name):
+        super().__init__()
+        super().greet(name)
+        print('Child class')
+c=Child('John')
